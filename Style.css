@@ -1,0 +1,50 @@
+/* ==========================================================================
+   Basic CSS Stylesheet
+   ========================================================================== */
+
+/* 1. Element Selector (Applies to the entire page) */
+body {
+    background-color: #f4f4f9; /* Light grey background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;            /* Dark grey text for readability */
+    line-height: 1.6;          /* Adds breathing room between lines of text */
+    margin: 0;
+    padding: 20px;
+}
+
+/* 2. Element Selector for Headings */
+h1 {
+    color: #2c3e50;            /* Deep blue/grey */
+    font-size: 2.5rem;         /* Scalable text size */
+    border-bottom: 2px solid #2c3e50;
+    padding-bottom: 10px;
+}
+
+/* 3. Class Selector (Use for multiple repeating elements) */
+.card {
+    background-color: #ffffff; /* White background */
+    border-radius: 8px;        /* Rounded corners */
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow drop */
+}
+
+/* 4. ID Selector (Use for a single, unique element) */
+#main-footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #7f8c8d;            /* Muted grey */
+}
+
+/* 5. Pseudo-class Selector (Changes state on hover) */
+a {
+    color: #3498db;            /* Bright blue links */
+    text-decoration: none;     /* Removes underline */
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #1abc9c;            /* Changes to teal on hover */
+    text-decoration: underline;
+}
